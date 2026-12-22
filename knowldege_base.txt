@@ -1,0 +1,397 @@
+========================================================
+CAREERCRAFT TECHNOLOGIES - KNOWLEDGE BASE
+========================================================
+
+PAGE 1: INSTITUTE AND COURSE INFORMATION
+
+1. ABOUT CAREERCRAFT TECHNOLOGIES
+--------------------------------------------------------
+
+CareerCraft Technologies is a Software Training Institute
+and Center of AI located in Lal Kuan, Ghaziabad,
+Uttar Pradesh, India.
+
+The institute provides professional IT training,
+software development courses, Artificial Intelligence
+training and career-oriented technical education.
+
+The institute focuses on practical learning, technical
+skills, real-world projects and industry-oriented training.
+
+Institute Name: CareerCraft Technologies
+Institute Type: Software Training Institute & Center of AI
+Location: Lal Kuan, Ghaziabad, Uttar Pradesh, India
+Website: https://www.careercrafttechnologies.com/
+Contact Number: +91 8006223390
+
+2. TRAINER PROFILE
+--------------------------------------------------------
+
+Trainer Name: Mr. Vijendra Singh
+
+Total Professional Experience: 18+ Years
+Teaching Experience: 12 Years
+Software Development Experience: 6 Years
+
+Specialization:
+- Core Java
+- Advanced Java
+- Java Full Stack
+- Spring Boot
+- Microservices
+- Hibernate
+- REST APIs
+
+Mr. Vijendra Singh is an experienced Java Spring Boot
+Trainer with both teaching and software development
+industry experience.
+
+3. COURSES AND FEES
+========================================================
+
+1. JAVA FULL STACK DEVELOPMENT
+Fee: Rs. 28,500
+
+Topics: Core Java, Advanced Java, OOP, Collections,
+JDBC, Hibernate, Spring Boot, Spring Security,
+Microservices, REST APIs, MySQL, HTML, CSS,
+JavaScript and React JS.
+
+Career Opportunities: Java Developer, Java Full Stack
+Developer, Spring Boot Developer and Software Engineer.
+
+2. PYTHON FULL STACK DEVELOPMENT
+Fee: Rs. 25,500
+
+Topics: Python, OOP, HTML, CSS, JavaScript, Django,
+Flask, FastAPI, SQL, REST APIs and Web Development.
+
+Career Opportunities: Python Developer, Backend
+Developer, Python Full Stack Developer and Web Developer.
+
+3. DATA ANALYTICS
+Fee: Rs. 25,500
+
+Topics: Excel, Advanced Excel, SQL, Python, NumPy,
+Pandas, Power BI, Tableau, Statistics and Data
+Visualization.
+
+Career Opportunities: Data Analyst, Business Analyst,
+MIS Analyst and Business Intelligence Analyst.
+
+4. DATA SCIENCE
+Fee: Rs. 30,500
+
+Topics: Python, NumPy, Pandas, Statistics, SQL,
+Machine Learning, Scikit-Learn, Data Visualization,
+Regression and Classification.
+
+Career Opportunities: Data Scientist, Data Analyst
+and Machine Learning Engineer.
+
+5. GENERATIVE AI AND AGENTIC AI
+Fee: Rs. 35,500
+
+Topics: Generative AI, LLMs, Prompt Engineering,
+OpenAI API, LangChain, LangGraph, AI Agents,
+Agentic AI, RAG, ChromaDB, Embeddings and AI Chatbots.
+
+Projects: AI Chatbot, PDF Question Answering Chatbot,
+RAG Application, AI Document Assistant and AI Agents.
+
+Career Opportunities: Generative AI Developer,
+Agentic AI Developer, AI Engineer and LLM Developer.
+
+6. DEVOPS TRAINING
+Fee: Rs. 27,500
+
+Topics: Linux, Git, GitHub, Jenkins, CI/CD,
+Docker, Kubernetes, Ansible and Terraform.
+
+Career Opportunities: DevOps Engineer, Cloud Engineer
+and Site Reliability Engineer.
+
+7. CLOUD COMPUTING
+Fee: Rs. 27,500
+
+Topics: Cloud Fundamentals, AWS, Microsoft Azure,
+Google Cloud Platform, Cloud Infrastructure,
+Cloud Storage, Networking and Deployment.
+
+Career Opportunities: Cloud Engineer, AWS Engineer
+and Cloud Administrator.
+
+8. DIGITAL MARKETING
+Fee: Rs. 25,500
+
+Topics: SEO, Social Media Marketing, Google Ads,
+Meta Ads, Facebook Ads, Instagram Marketing,
+Content Marketing, Email Marketing and Analytics.
+
+Career Opportunities: Digital Marketing Executive,
+SEO Executive, PPC Executive and Social Media Manager.
+
+9. .NET DEVELOPMENT
+Fee: Rs. 27,500
+
+Topics: C#, OOP, .NET, ASP.NET Core, MVC,
+Entity Framework, SQL Server and REST APIs.
+
+Career Opportunities: .NET Developer, ASP.NET
+Developer, Backend Developer and Software Engineer.
+
+10. SOFTWARE TESTING
+Course Areas: Manual Testing and Automation Testing.
+
+Topics: SDLC, STLC, Test Cases, Bug Life Cycle,
+Functional Testing, Regression Testing, API Testing,
+SQL, Selenium and Postman.
+
+Fee: Contact the institute for current fee.
+
+OTHER TRAINING AREAS:
+- Cybersecurity
+- Web Development
+- Artificial Intelligence
+
+Contact the institute for current availability and fees.
+
+4. COURSE FEE SUMMARY
+========================================================
+
+Java Full Stack Development       Rs. 28,500
+Python Full Stack Development     Rs. 25,500
+Data Analytics                    Rs. 25,500
+Data Science                      Rs. 30,500
+Generative AI & Agentic AI        Rs. 35,500
+DevOps Training                   Rs. 27,500
+Cloud Computing                   Rs. 27,500
+Digital Marketing                 Rs. 25,500
+.NET Development                  Rs. 27,500
+
+All fees are in Indian Rupees (INR).
+
+========================================================
+PAGE 2: TRAINING, ADMISSION AND FAQs
+========================================================
+
+5. TRAINING BENEFITS
+--------------------------------------------------------
+
+CareerCraft Technologies focuses on practical and
+industry-oriented technical education.
+
+Training benefits include:
+- Experienced Trainer
+- Practical Programming
+- Hands-On Learning
+- Real-World Projects
+- Technical Assignments
+- Resume Building Guidance
+- Mock Interviews
+- Technical Interview Preparation
+- Career Guidance
+- Placement Assistance
+
+6. PLACEMENT ASSISTANCE
+--------------------------------------------------------
+
+CareerCraft Technologies provides placement-oriented
+support to help students prepare for IT industry jobs.
+
+Support includes resume preparation, mock interviews,
+technical interview guidance, career counselling
+and job opportunity assistance.
+
+Important: Placement assistance is provided, but
+employment or a job is not guaranteed.
+
+7. INTERNSHIP AND PRACTICAL TRAINING
+--------------------------------------------------------
+
+Practical training and project-based learning are
+important parts of the institute's training approach.
+
+Selected technical domains may include:
+Java Development, Python Development, Data Science,
+Artificial Intelligence, Software Testing, DevOps
+and Cloud Computing.
+
+Contact the institute for internship availability,
+duration, fees and other details.
+
+8. WHO CAN JOIN?
+--------------------------------------------------------
+
+Courses are suitable for:
+- College Students
+- BCA Students
+- MCA Students
+- B.Tech Students
+- B.Sc. Students
+- Fresh Graduates
+- Working Professionals
+- Job Seekers
+- Career Switchers
+- Beginners Interested in IT
+
+Eligibility may depend on the selected course.
+
+9. COURSE DURATION AND BATCH TIMINGS
+--------------------------------------------------------
+
+Exact current course durations and individual batch
+timings are not confirmed in this knowledge base.
+
+Institute opening and closing hours also need
+confirmation.
+
+For current information about:
+- Course Duration
+- Morning Batches
+- Afternoon Batches
+- Evening Batches
+- Weekend Batches
+- Online or Classroom Training
+
+Contact: +91 8006223390.
+
+10. ADMISSION PROCESS
+--------------------------------------------------------
+
+Students can follow these steps:
+
+1. Select their preferred course.
+2. Contact CareerCraft Technologies.
+3. Discuss the course syllabus.
+4. Confirm the course fee and duration.
+5. Check available batch timings.
+6. Discuss payment and admission details.
+7. Complete the admission process.
+
+11. FREQUENTLY ASKED QUESTIONS
+========================================================
+
+Q1. Where is CareerCraft Technologies located?
+
+CareerCraft Technologies is located in Lal kuan,
+Ghaziabad, Uttar Pradesh, India.
+
+Q2. What is the contact number?
+
+Contact Number: +91 8006223390.
+
+Q3. What is the Java Full Stack fee?
+
+The Java Full Stack course fee is Rs. 28,500.
+
+Q4. What is the Python Full Stack fee?
+
+The Python Full Stack course fee is Rs. 25,500.
+
+Q5. What is the Data Analytics fee?
+
+The Data Analytics course fee is Rs. 25,500.
+
+Q6. What is the Data Science fee?
+
+The Data Science course fee is Rs. 30,500.
+
+Q7. What is the Generative AI course fee?
+
+The Generative AI and Agentic AI course fee
+is Rs. 35,500.
+
+Q8. What is the DevOps course fee?
+
+The DevOps training fee is Rs. 27,500.
+
+Q9. What is the Cloud Computing fee?
+
+The Cloud Computing course fee is Rs. 27,500.
+
+Q10. What is the Digital Marketing fee?
+
+The Digital Marketing course fee is Rs. 25,500.
+
+Q11. What is the .NET course fee?
+
+The .NET Development course fee is Rs. 27,500.
+
+Q12. Does the institute provide placement assistance?
+
+Yes. The institute provides resume guidance,
+mock interviews and interview preparation support.
+Job placement is not guaranteed.
+
+Q13. Who is the Java trainer?
+
+Mr.Vijendra Singh is the Java Spring Boot Trainer
+with 18+ years of professional experience.
+
+Q14. Does the institute provide AI training?
+
+Yes. Generative AI and Agentic AI training
+is available.
+
+Q15. What is the course duration?
+
+Contact +91 8006223390 for the latest duration.
+
+Q16. What are the opening and closing timings?
+
+Contact +91 8006223390 to confirm current timings.
+
+Q17. How can I take admission?
+
+Call +91 8006223390 or visit
+https://www.careercrafttechnologies.com/
+
+12. CHATBOT INSTRUCTIONS
+========================================================
+
+You are the official AI assistant of CareerCraft
+Technologies, Lal Kuan, Ghaziabad.
+
+Your responsibilities:
+- Answer questions about courses.
+- Provide accurate course fees.
+- Explain course topics.
+- Share institute contact details.
+- Explain admission procedures.
+- Provide placement assistance information.
+- Guide students toward suitable courses.
+
+IMPORTANT RULES:
+
+1. Always answer politely and professionally.
+2. Use the provided knowledge base.
+3. Always mention fees in Indian Rupees.
+4. Never invent course fees or durations.
+5. Never guess institute opening hours.
+6. Never promise guaranteed placement.
+7. If information is unavailable, ask the student
+   to contact +91 8006223390.
+8. Keep answers short, clear and student-friendly.
+9. For admission enquiries, encourage students
+   to contact CareerCraft Technologies.
+
+========================================================
+CONTACT DETAILS
+========================================================
+
+CareerCraft Technologies
+Software Training Institute & Center of AI
+
+Location: Lal Kuan, Ghaziabad, Uttar Pradesh, India.
+
+Contact: +91 8006223390
+
+Website:
+https://www.careercrafttechnologies.com/
+
+Trainer: Mr. Vijendra Singh
+
+========================================================
+END OF KNOWLEDGE BASE
+========================================================
